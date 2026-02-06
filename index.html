@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nickal Basel Tech - Premium Gadgets & Gaming Gear</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f8f9fa;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(to right, #1a1a2e, #16213e);
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+      margin: 20px 0;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.1rem;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #00d4ff;
+    }
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      background: #0f3460;
+      color: white;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+    .hero p {
+      font-size: 1.3rem;
+      margin-bottom: 30px;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .btn {
+      display: inline-block;
+      background-color: #00d4ff;
+      color: #000;
+      padding: 15px 40px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1.2rem;
+      transition: background 0.3s, transform 0.2s;
+    }
+    .btn:hover {
+      background-color: #00b7e0;
+      transform: scale(1.05);
+    }
+    .section-title {
+      text-align: center;
+      font-size: 2.5rem;
+      margin: 60px 0 40px;
+      color: #1a1a2e;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin-bottom: 60px;
+    }
+    .product-card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .product-card:hover {
+      transform: translateY(-10px);
+    }
+    .product-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+    .product-info {
+      padding: 20px;
+    }
+    .product-info h3 {
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+      color: #1a1a2e;
+    }
+    .price {
+      color: #00c853;
+      font-size: 1.5rem;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+    .buy-btn {
+      background: #000;
+      color: white;
+      padding: 12px 30px;
+      border: none;
+      border-radius: 50px;
+      font-weight: bold;
+      cursor: pointer;
+      width: 80%;
+      margin-top: 10px;
+      transition: background 0.3s;
+    }
+    .buy-btn:hover {
+      background: #333;
+    }
+    footer {
+      background: #1a1a2e;
+      color: white;
+      text-align: center;
+      padding: 30px 0;
+      margin-top: 60px;
+    }
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2.2rem; }
+      .hero { padding: 60px 20px; }
+      nav ul { gap: 15px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <h2 style="font-size: 2.2rem; margin-bottom: 10px;">Nickal Basel Tech</h2>
+    </div>
+  </header>
+
+  <nav>
+    <div class="container">
+      <ul>
+        <li><a href="#">Laptops</a></li>
+        <li><a href="#">Smartphones</a></li>
+        <li><a href="#">Gaming Gear</a></li>
+        <li><a href="#">Accessories</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Next-Gen Tech for Gamers & Creators</h1>
+      <p>Discover premium gaming laptops, flagship smartphones, powerful PCs, and cutting-edge accessories designed for performance and style.</p>
+      <a href="#" class="btn">Shop Now</a>
+    </div>
+  </section>
+
+  <section class="container">
+    <h2 class="section-title">Our Best Sellers</h2>
+
+    <div class="products">
+
+      <div class="product-card">
+        <img src="https://i.rtings.com/assets/pages/6dRuEBex/best-gaming-laptops-20242028-medium.jpg?format=auto" alt="High-Performance Gaming Laptop">
+        <div class="product-info">
+          <h3>Ultra Gaming Laptop</h3>
+          <div class="price">Rs. 185000</div>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://cdn.mos.cms.futurecdn.net/H86R2cqtPggqAGWVH7ThqP.jpg" alt="RGB Gaming Laptop">
+        <div class="product-info">
+          <h3>Legion Pro Gaming Laptop</h3>
+          <div class="price">Rs. 220000</div>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://sixcolors.com/wp-content/uploads/2024/10/iphone16-pro-6c.jpg" alt="iPhone 16 Pro">
+        <div class="product-info">
+          <h3>iPhone 16 Pro Max</h3>
+          <div class="price">Rs. 165000</div>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://images.prismic.io/leetdesk/c5527f47-def9-433c-9cce-23f286dbfea2_Front.jpg?auto=compress,format&rect=0,374,4000,2250&w=1920&h=1080" alt="Gaming PC Setup">
+        <div class="product-info">
+          <h3>RGB Gaming Desktop PC</h3>
+          <div class="price">Rs. 280000</div>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://cdn.cs.1worldsync.com/d9/6b/d96b8bb6-0cd4-45ef-a223-1c2c272400b5.jpg" alt="Wireless Gaming Headset">
+        <div class="product-info">
+          <h3>RGB Wireless Gaming Headset</h3>
+          <div class="price">Rs. 18000</div>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Nickal Basel Tech. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
